@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harpreet Singh – Cloud Security Engineer</title>
+<meta name="description" content="Harpreet Singh is a cloud security engineer (AWS Security Specialty) securing fintech and SaaS workloads across AWS, Azure and OCI with CNAPP, runtime protection, IAM hardening and detection engineering.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2314232E'/%3E%3Ctext x='50' y='68' font-size='56' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%234FD1C5'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F2F5F7; --panel:#FFFFFF; --ink:#14232E; --muted:#51626E;
+  --teal:#0E7C86; --teal-soft:#DDF1F2; --line:#C9D5DC;
+  --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --body:'Source Sans 3','Segoe UI',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0}
+
+/* top bar */
+header.bar{padding:20px 0}
+header.bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font:800 1.15rem var(--display);color:var(--ink);text-decoration:none}
+nav a{margin-left:22px;color:var(--muted);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--teal)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center;padding:40px 0 56px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:800;letter-spacing:-.02em;max-width:15ch}
+.hero p.lead{font-size:1.2rem;color:var(--muted);max-width:52ch;margin:22px 0 28px}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.primary{background:var(--ink);color:#fff}
+.btn:hover{border-color:var(--teal);color:var(--teal)}
+.btn.primary:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+.portrait{width:100%;max-width:340px;aspect-ratio:8/9;object-fit:cover;object-position:top;border-radius:999px 999px 10px 10px;background:var(--line);justify-self:end;display:block}
+
+/* pipeline */
+.pipe{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:28px}
+.pipe h2{font-size:1.5rem}
+.pipe .sub{color:var(--muted);margin:6px 0 24px;max-width:60ch}
+.stages{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:12px;align-items:stretch}
+.stage{border:1.5px solid var(--ink);border-radius:8px;padding:16px}
+.stage.mid{background:var(--teal-soft);border-color:var(--teal)}
+.stage h3{font-size:1.05rem;margin-bottom:4px}
+.stage p{margin:0 0 12px;color:var(--muted);font-size:.95rem;line-height:1.45}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:.9rem;font-weight:600}
+.stage.mid .chips span{background:#fff;border-color:#9CCFD3}
+.arrow{align-self:center;font:800 1.6rem var(--display);color:var(--teal)}
+.result{margin:22px 0 0;padding-top:16px;border-top:1px solid var(--line);font-weight:600}
+
+/* sections */
+section{padding:64px 0 0}
+section>.wrap>h2{font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:28px}
+.row{display:grid;grid-template-columns:220px 1fr;gap:32px;padding:26px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row .meta{color:var(--muted);font-size:.97rem}
+.row .meta strong{display:block;color:var(--ink);font-size:1.05rem}
+.row h3{font-size:1.3rem;margin-bottom:10px}
+.row ul{margin:0;padding-left:1.1em}
+.row li{margin-bottom:8px;max-width:70ch}
+.row li::marker{color:var(--teal)}
+.row p{margin:0 0 10px;max-width:70ch}
+
+/* skills */
+.skill dt{font:700 1.1rem var(--display)}
+.skill dd{margin:4px 0 0;max-width:70ch}
+.level{color:var(--teal);font-weight:600}
+
+/* certs */
+.certs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px}
+.certs li{padding:14px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}
+.certs span{color:var(--muted);white-space:nowrap}
+
+/* contact */
+.contact{margin-top:72px;background:var(--ink);color:#fff;padding:56px 0}
+.contact h2{font-size:clamp(1.8rem,4vw,2.6rem);max-width:20ch;margin-bottom:14px}
+.contact p{color:#BFD0DA;max-width:55ch;margin:0 0 26px}
+.contact .btn{border-color:#fff;color:#fff}
+.contact .btn.primary{background:#fff;color:var(--ink)}
+.contact .btn:hover{border-color:#4FD1C5;color:#4FD1C5}
+.contact .btn.primary:hover{background:#4FD1C5;color:var(--ink)}
+footer{padding:20px 0 32px;color:var(--muted);font-size:.9rem;background:var(--bg)}
+
+@media (max-width:800px){
+  .hero{grid-template-columns:1fr;gap:32px}
+  .portrait{justify-self:start;max-width:260px;order:-1}
+  .stages{grid-template-columns:1fr}
+  .arrow{transform:rotate(90deg);justify-self:center}
+  .row{grid-template-columns:1fr;gap:8px}
+  .certs{grid-template-columns:1fr}
+  nav a{margin:0 18px 0 0}
+}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top">Harpreet Singh</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <h1>I secure cloud workloads for fintech and SaaS teams.</h1>
+        <p class="lead">Cloud security engineer with 2.5+ years across AWS, Azure and OCI, and an AWS Certified Security – Specialty. I harden accounts, protect running workloads, and build the detection that catches what slips through.</p>
+        <div class="links">
+          <a class="btn primary" href="mailto:admin@harpreetsingh.me">Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/harpreetsingh333/" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/HarpreetVaid" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <img class="portrait" src="photo.jpg" alt="Portrait of Harpreet Singh in a black turban and suit" width="825" height="921">
+    </div>
+
+    <div class="pipe" aria-labelledby="pipe-title">
+      <h2 id="pipe-title">How I secure a cloud environment</h2>
+      <p class="sub">Three layers on every engagement: close gaps before deploy, protect what is running, and make sure the right alert reaches the right person.</p>
+      <div class="stages">
+        <div class="stage">
+          <h3>Prevent</h3>
+          <p>Least-privilege IAM, guardrails and shift-left checks so risky changes never ship.</p>
+          <div class="chips"><span>IAM</span><span>Terraform</span><span>Orca IaC scanning</span><span>GitHub Actions gates</span><span>WAF</span></div>
+        </div>
+        <div class="arrow" aria-hidden="true">&rarr;</div>
+        <div class="stage mid">
+          <h3>Protect and detect</h3>
+          <p>Posture, vulnerability and runtime visibility across accounts, subscriptions and containers.</p>
+          <div class="chips"><span>GuardDuty</span><span>Security Hub</span><span>AWS Config</span><span>Orca CNAPP</span><span>Upwind eBPF</span></div>
+        </div>
+        <div class="arrow" aria-hidden="true">&rarr;</div>
+        <div class="stage">
+          <h3>Respond</h3>
+          <p>Clean telemetry, tuned detections and playbooks, then root cause analysis after incidents.</p>
+          <div class="chips"><span>OpenTelemetry</span><span>OpenSearch</span><span>FortiSIEM</span><span>RCA</span></div>
+        </div>
+      </div>
+      <p class="result">Result at my current client: 40% less SIEM alert noise and 30% faster MTTR.</p>
+    </div>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Work</h2>
+      <div class="row">
+        <div class="meta"><strong>RockLadder Technologies</strong>Security Consultant<br>Jan 2026 – present<br>Gurugram, India</div>
+        <div>
+          <p>Dedicated cloud security engineering and monitoring for an RBI-regulated fintech client, as part of a managed security services team.</p>
+          <ul>
+            <li>Tuned GuardDuty, Security Hub, WAF and Azure native controls to enforce logging, alerting and compliance baselines.</li>
+            <li>Deployed Upwind eBPF runtime sensors and tuned Orca CNAPP for agentless posture and vulnerability context on containerised services.</li>
+            <li>Used Terraform for foundational AWS security resources, and wired Orca IaC scanning into GitHub Actions gates to block risky changes before deploy.</li>
+            <li>Led root cause analysis on high-priority cloud incidents and coordinated containment with application owners.</li>
+            <li>Built FortiSIEM and OpenSearch ingestion with custom GROK parsers and correlation rules for fintech threat patterns, cutting alert noise by 40%.</li>
+            <li>Architected OpenTelemetry collectors that standardise logs, traces and metrics across clouds, so detections work on consistent data.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="row">
+        <div class="meta"><strong>Cywarden Inc</strong>Security Engineer<br>Aug 2024 – Jan 2026<br>Mohali, India</div>
+        <div>
+          <p>Moved from SOC analyst (L2) to DevSecOps (L3) on a US SaaS client engagement.</p>
+          <ul>
+            <li>Hardened IAM least privilege, network segmentation and encryption across multi-account AWS and Azure environments.</li>
+            <li>Built AWS and Azure monitoring baselines with GuardDuty, CloudWatch, Security Hub and WAF.</li>
+            <li>Acted as L2 escalation for complex incidents, delivering RCAs and post-incident hardening; automated routine phishing and malware triage.</li>
+            <li>Deployed a centralised OpenSearch/ELK SIEM with OpenTelemetry ingestion, Elastic Agent, Sysmon and custom GROK parsers.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="row">
+        <div class="meta"><strong>Hoping Minds</strong>Cyber Security Intern<br>Jan – Jul 2024<br>Mohali, India</div>
+        <div>
+          <ul>
+            <li>Reviewed AWS configurations and CSPM alerts to find misconfigurations across IAM, storage and networking.</li>
+            <li>Worked with engineers to validate fixes and strengthen logging, encryption and access-control guardrails.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="row">
+        <div class="meta"><strong>OpenFleet</strong>Open source, Go<br>2025 – present</div>
+        <div>
+          <h3>A control plane for fleets of OpenTelemetry Collectors</h3>
+          <p>Security detections are only as good as the data behind them. OpenFleet manages collectors over the OpAMP protocol (remote configuration, health and state sync, capability discovery) so security telemetry stays consistent across environments.</p>
+          <ul>
+            <li>Tenant-aware pipelines, tail-based sampling and dynamic processors for logs, traces and metrics.</li>
+            <li>Declarative policies and zero-downtime rolling updates to collectors.</li>
+            <li>Pluggable exporters for OpenSearch, FortiSIEM and vendor backends.</li>
+          </ul>
+          <p style="margin-top:14px"><a href="https://github.com/HarpreetVaid" rel="noopener">See my GitHub profile</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <dl class="skill">
+        <div class="row">
+          <dt>Cloud security engineering<br><span class="level">Advanced</span></dt>
+          <dd>AWS (GuardDuty, Security Hub, WAF, Config, CloudWatch, IAM), Azure native controls, Python and Go automation, Linux, cloud security architecture. Working knowledge of Terraform and GitHub Actions.</dd>
+        </div>
+        <div class="row">
+          <dt>Runtime protection and CNAPP<br><span class="level">Advanced</span></dt>
+          <dd>Upwind eBPF runtime sensors; Orca Security for agentless CSPM, CIEM and vulnerability management; container and Kubernetes workload protection and risk prioritisation.</dd>
+        </div>
+        <div class="row">
+          <dt>Detection and telemetry<br><span class="level">Expert</span></dt>
+          <dd>OpenTelemetry Collector and SDK, OpAMP, Data Prepper, OpenSearch and ELK, FortiSIEM, custom processors and GROK parsers, standard pipelines for logs, traces and metrics.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="credentials">
+    <div class="wrap">
+      <h2>Certifications and education</h2>
+      <ul class="certs">
+        <li>AWS Certified Security – Specialty <span>Mar 2026</span></li>
+        <li>AWS Certified Solutions Architect – Associate <span>Feb 2026</span></li>
+        <li>Orca Security Cloud 101 Certified <span>May 2026</span></li>
+        <li>OCI 2025 Certified Architect Associate <span>Oct 2025</span></li>
+        <li>LFS148: Getting Started with OpenTelemetry <span>Linux Foundation</span></li>
+        <li>B.Tech, Computer Science and Engineering, IKGPTU <span>2020 – 2024</span></li>
+      </ul>
+      <p style="color:var(--muted);margin-top:18px">Languages: English, Hindi, Punjabi.</p>
+    </div>
+  </section>
+</main>
+
+<div class="contact" id="contact">
+  <div class="wrap">
+    <h2>Securing a cloud environment? Let’s talk.</h2>
+    <p>I’m open to conversations about cloud security engineering, CNAPP and runtime protection, and detection work.</p>
+    <div class="links">
+      <a class="btn primary" href="mailto:admin@harpreetsingh.me">admin@harpreetsingh.me</a>
+      <a class="btn" href="mailto:harpreet798677@gmail.com">harpreet798677@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/harpreetsingh333/" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/HarpreetVaid" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</div>
+<footer><div class="wrap">&copy; 2026 Harpreet Singh</div></footer>
+
+</body>
+</html>
