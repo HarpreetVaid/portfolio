@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Harpreet Singh – Cloud Security Engineer</title>
-<meta name="description" content="Harpreet Singh is a cloud security engineer (AWS Security Specialty) securing fintech and SaaS workloads across AWS, Azure and OCI with CNAPP, runtime protection, IAM hardening and detection engineering.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2314232E'/%3E%3Ctext x='50' y='68' font-size='56' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%234FD1C5'%3EH%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Harpreet Singh is a cloud security engineer (AWS Security Specialty) covering cloud security, application security and vulnerability management for fintech and SaaS workloads across AWS, Azure and OCI.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230B2447'/%3E%3Ctext x='50' y='68' font-size='56' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%2393C5FD'%3EH%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#F2F5F7; --panel:#FFFFFF; --ink:#14232E; --muted:#51626E;
-  --teal:#0E7C86; --teal-soft:#DDF1F2; --line:#C9D5DC;
+  --bg:#FFFFFF; --panel:#F3F8FF; --ink:#0B2447; --muted:#475A78;
+  --teal:#1D6FE0; --teal-soft:#E3EEFD; --line:#CFE0F5;
   --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
   --body:'Source Sans 3','Segoe UI',system-ui,sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+body{margin:0;background:linear-gradient(#E3EEFD,#FFFFFF 560px) no-repeat,var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
 a{color:var(--teal)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
 .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
@@ -52,8 +52,8 @@ nav a:hover{color:var(--teal)}
 .stage h3{font-size:1.05rem;margin-bottom:4px}
 .stage p{margin:0 0 12px;color:var(--muted);font-size:.95rem;line-height:1.45}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
-.chips span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:.9rem;font-weight:600}
-.stage.mid .chips span{background:#fff;border-color:#9CCFD3}
+.chips span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:.9rem;font-weight:600}
+.stage.mid .chips span{background:#fff;border-color:#9DC1F2}
 .arrow{align-self:center;font:800 1.6rem var(--display);color:var(--teal)}
 .result{margin:22px 0 0;padding-top:16px;border-top:1px solid var(--line);font-weight:600}
 
@@ -70,6 +70,28 @@ section>.wrap>h2{font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:28px}
 .row li::marker{color:var(--teal)}
 .row p{margin:0 0 10px;max-width:70ch}
 
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:32px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px}
+.card h3{font-size:1.2rem;margin-bottom:8px}
+.card p{margin:0 0 14px;color:var(--muted)}
+.label{margin:36px 0 0;font:700 .95rem var(--display);color:var(--teal);letter-spacing:.02em}
+@media (max-width:800px){.grid{grid-template-columns:1fr}}
+
+.about p{max-width:72ch;margin:0 0 14px}
+.do{background:var(--panel);border-left:4px solid var(--teal);border-radius:0 8px 8px 0;padding:20px 24px;margin-top:22px}
+.do h3{font-size:1.1rem;color:var(--teal);margin-bottom:10px}
+.do ul{margin:0;padding-left:1.1em}.do li{margin-bottom:8px;max-width:72ch}.do li::marker{color:var(--teal)}
+details{border:1px solid var(--line);border-radius:8px;background:var(--panel);margin-bottom:10px}
+summary{cursor:pointer;padding:14px 18px;font:700 1.05rem var(--display);display:flex;justify-content:space-between;align-items:center;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--teal);font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"\2212"}
+details .body{padding:0 18px 16px;max-width:72ch}
+.lvl{color:var(--teal);font:600 .9rem var(--body);margin-left:10px}
+.flow{display:flex;align-items:center;gap:6px;flex-wrap:wrap;background:var(--teal-soft);border-radius:8px;padding:12px;margin-bottom:16px;font-size:.85rem;font-weight:600}
+.flow span{background:#fff;border:1px solid #9DC1F2;border-radius:6px;padding:3px 10px}
+.flow i{font-style:normal;color:var(--teal)}
+
 /* skills */
 .skill dt{font:700 1.1rem var(--display)}
 .skill dd{margin:4px 0 0;max-width:70ch}
@@ -83,11 +105,11 @@ section>.wrap>h2{font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:28px}
 /* contact */
 .contact{margin-top:72px;background:var(--ink);color:#fff;padding:56px 0}
 .contact h2{font-size:clamp(1.8rem,4vw,2.6rem);max-width:20ch;margin-bottom:14px}
-.contact p{color:#BFD0DA;max-width:55ch;margin:0 0 26px}
+.contact p{color:#C3D6F2;max-width:55ch;margin:0 0 26px}
 .contact .btn{border-color:#fff;color:#fff}
 .contact .btn.primary{background:#fff;color:var(--ink)}
-.contact .btn:hover{border-color:#4FD1C5;color:#4FD1C5}
-.contact .btn.primary:hover{background:#4FD1C5;color:var(--ink)}
+.contact .btn:hover{border-color:#93C5FD;color:#93C5FD}
+.contact .btn.primary:hover{background:#93C5FD;color:var(--ink)}
 footer{padding:20px 0 32px;color:var(--muted);font-size:.9rem;background:var(--bg)}
 
 @media (max-width:800px){
@@ -107,7 +129,7 @@ footer{padding:20px 0 32px;color:var(--muted);font-size:.9rem;background:var(--b
   <div class="wrap">
     <a class="brand" href="#top">Harpreet Singh</a>
     <nav aria-label="Sections">
-      <a href="#work">Work</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#skills">Toolkit</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -116,8 +138,8 @@ footer{padding:20px 0 32px;color:var(--muted);font-size:.9rem;background:var(--b
   <div class="wrap">
     <div class="hero">
       <div>
-        <h1>I secure cloud workloads for fintech and SaaS teams.</h1>
-        <p class="lead">Cloud security engineer with 2.5+ years across AWS, Azure and OCI, and an AWS Certified Security – Specialty. I harden accounts, protect running workloads, and build the detection that catches what slips through.</p>
+        <h1>I find cloud security risk, design the fix, and build it with DevOps.</h1>
+        <p class="lead">Cloud security engineer with 2.5+ years across AWS, Azure and OCI, and an AWS Certified Security – Specialty. I cover cloud security, application security and vulnerability management for fintech and SaaS teams. I don’t stop at the finding: I design the solution, work with DevOps to roll it out, and fix things hands-on myself.</p>
         <div class="links">
           <a class="btn primary" href="mailto:admin@harpreetsingh.me">Email me</a>
           <a class="btn" href="https://www.linkedin.com/in/harpreetsingh333/" rel="noopener">LinkedIn</a>
@@ -133,14 +155,14 @@ footer{padding:20px 0 32px;color:var(--muted);font-size:.9rem;background:var(--b
       <div class="stages">
         <div class="stage">
           <h3>Prevent</h3>
-          <p>Least-privilege IAM, guardrails and shift-left checks so risky changes never ship.</p>
-          <div class="chips"><span>IAM</span><span>Terraform</span><span>Orca IaC scanning</span><span>GitHub Actions gates</span><span>WAF</span></div>
+          <p>Least-privilege IAM, guardrails and application security checks in CI so risky changes never ship.</p>
+          <div class="chips"><span>IAM</span><span>Terraform</span><span>Orca IaC scanning</span><span>SAST/SCA</span><span>GitHub Actions gates</span><span>WAF</span></div>
         </div>
         <div class="arrow" aria-hidden="true">&rarr;</div>
         <div class="stage mid">
-          <h3>Protect and detect</h3>
-          <p>Posture, vulnerability and runtime visibility across accounts, subscriptions and containers.</p>
-          <div class="chips"><span>GuardDuty</span><span>Security Hub</span><span>AWS Config</span><span>Orca CNAPP</span><span>Upwind eBPF</span></div>
+          <h3>Find, fix and protect</h3>
+          <p>Vulnerability management, posture and runtime visibility across accounts, subscriptions and containers.</p>
+          <div class="chips"><span>Orca vuln mgmt</span><span>CSPM + CIEM</span><span>GuardDuty</span><span>Security Hub</span><span>Upwind eBPF</span></div>
         </div>
         <div class="arrow" aria-hidden="true">&rarr;</div>
         <div class="stage">
@@ -152,6 +174,26 @@ footer{padding:20px 0 32px;color:var(--muted);font-size:.9rem;background:var(--b
       <p class="result">Result at my current client: 40% less SIEM alert noise and 30% faster MTTR.</p>
     </div>
   </div>
+
+  <section id="about">
+    <div class="wrap about">
+      <h2>About</h2>
+      <p>I’m a cloud security engineer. Right now I’m a security consultant at RockLadder Technologies, providing cloud security engineering and monitoring for an RBI-regulated fintech client. Before that I moved from SOC analyst (L2) to DevSecOps (L3) on a US SaaS engagement at Cywarden.</p>
+      <p>My work covers the full loop: finding and prioritising risk, designing the solution, working with DevOps and platform teams to roll it out, and fixing things hands-on myself when needed. Detection and telemetry make sure the right signals reach the right tools.</p>
+      <div class="do">
+        <h3>What I do</h3>
+        <ul>
+          <li><strong>Design the fix</strong> for security findings, then work with DevOps and platform teams to implement it, or implement it myself with Terraform and automation.</li>
+          <li>Harden <strong>AWS and Azure</strong> environments with least-privilege IAM, network segmentation, encryption and centralised logging.</li>
+          <li>Run <strong>vulnerability management</strong> with Orca (CSPM, CIEM and vulnerability scanning) and prioritise fixes by real risk.</li>
+          <li>Put <strong>application security checks in CI</strong>: Terraform, IaC scanning and SAST/SCA where supported, enforced as GitHub Actions gates.</li>
+          <li>Protect containerised workloads at runtime with <strong>Upwind eBPF</strong> and Orca.</li>
+          <li>Build <strong>detection pipelines</strong> from OpenTelemetry into OpenSearch and FortiSIEM, with custom GROK parsers and correlation rules.</li>
+          <li>Lead <strong>incident response and root cause analysis</strong>, then harden what failed.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
   <section id="work">
     <div class="wrap">
@@ -210,26 +252,57 @@ footer{padding:20px 0 32px;color:var(--muted);font-size:.9rem;background:var(--b
           <p style="margin-top:14px"><a href="https://github.com/HarpreetVaid" rel="noopener">See my GitHub profile</a></p>
         </div>
       </div>
+      <p class="label">SELECTED CLIENT WORK (DETAILS ANONYMISED)</p>
+      <div class="grid">
+        <article class="card">
+          <div class="flow"><span>IAM</span><i>&rarr;</i><span>Logging</span><i>&rarr;</i><span>Detection</span><i>&rarr;</i><span>Alerts</span></div>
+          <h3>Multi-account cloud security baseline</h3>
+          <p>Hardened IAM least privilege, network segmentation, encryption and logging across multi-account AWS and Azure environments, with GuardDuty, Security Hub, Config and WAF feeding one alerting standard.</p>
+          <div class="chips"><span>AWS</span><span>Azure</span><span>IAM</span><span>GuardDuty</span><span>Security Hub</span></div>
+        </article>
+        <article class="card">
+          <div class="flow"><span>Orca scan</span><i>&rarr;</i><span>Risk context</span><i>&rarr;</i><span>Prioritise</span><i>&rarr;</i><span>Fix</span></div>
+          <h3>Vulnerability management and prioritisation</h3>
+          <p>Agentless Orca scanning for vulnerabilities, misconfigurations and identity risk across cloud workloads, with Upwind runtime context to rank what matters, and fixes validated with the engineers who own them.</p>
+          <div class="chips"><span>Orca</span><span>CSPM</span><span>CIEM</span><span>Vulnerability management</span></div>
+        </article>
+        <article class="card">
+          <div class="flow"><span>Terraform</span><i>&rarr;</i><span>Scan</span><i>&rarr;</i><span>CI gate</span><i>&rarr;</i><span>Deploy</span></div>
+          <h3>Shift-left application security gates</h3>
+          <p>Terraform provisions the foundational AWS security resources, while Orca IaC scanning and SAST/SCA checks (where supported) run as GitHub Actions policy gates that block risky changes before deploy.</p>
+          <div class="chips"><span>Terraform</span><span>Orca</span><span>SAST/SCA</span><span>GitHub Actions</span></div>
+        </article>
+        <article class="card">
+          <div class="flow"><span>Containers</span><i>&rarr;</i><span>eBPF sensor</span><i>&rarr;</i><span>Orca context</span><i>&rarr;</i><span>Risk</span></div>
+          <h3>Runtime protection for containers</h3>
+          <p>Upwind eBPF sensors and agentless Orca CNAPP give runtime and posture context on containerised services, so risk can be prioritised instead of triaged alert by alert.</p>
+          <div class="chips"><span>Upwind</span><span>Orca</span><span>eBPF</span><span>Kubernetes</span></div>
+        </article>
+        <article class="card">
+          <div class="flow"><span>Logs</span><i>&rarr;</i><span>OTel + GROK</span><i>&rarr;</i><span>SIEM</span><i>&rarr;</i><span>Playbooks</span></div>
+          <h3>SIEM alert-noise reduction</h3>
+          <p>Custom GROK parsers and OpenTelemetry routing into OpenSearch and FortiSIEM cut alert noise by 40%. Automated triage playbooks improved mean time to respond by 30%.</p>
+          <div class="chips"><span>OpenTelemetry</span><span>GROK</span><span>FortiSIEM</span><span>OpenSearch</span></div>
+        </article>
+        <article class="card">
+          <div class="flow"><span>Detect</span><i>&rarr;</i><span>Contain</span><i>&rarr;</i><span>RCA</span><i>&rarr;</i><span>Harden</span></div>
+          <h3>Incident response and root cause analysis</h3>
+          <p>Led deep-dive RCAs on high-priority cloud incidents, coordinated containment with application owners, and delivered post-incident hardening so the same gap does not reopen.</p>
+          <div class="chips"><span>RCA</span><span>Containment</span><span>Hardening</span></div>
+        </article>
+      </div>
     </div>
   </section>
 
   <section id="skills">
     <div class="wrap">
-      <h2>Skills</h2>
-      <dl class="skill">
-        <div class="row">
-          <dt>Cloud security engineering<br><span class="level">Advanced</span></dt>
-          <dd>AWS (GuardDuty, Security Hub, WAF, Config, CloudWatch, IAM), Azure native controls, Python and Go automation, Linux, cloud security architecture. Working knowledge of Terraform and GitHub Actions.</dd>
-        </div>
-        <div class="row">
-          <dt>Runtime protection and CNAPP<br><span class="level">Advanced</span></dt>
-          <dd>Upwind eBPF runtime sensors; Orca Security for agentless CSPM, CIEM and vulnerability management; container and Kubernetes workload protection and risk prioritisation.</dd>
-        </div>
-        <div class="row">
-          <dt>Detection and telemetry<br><span class="level">Expert</span></dt>
-          <dd>OpenTelemetry Collector and SDK, OpAMP, Data Prepper, OpenSearch and ELK, FortiSIEM, custom processors and GROK parsers, standard pipelines for logs, traces and metrics.</dd>
-        </div>
-      </dl>
+      <h2>Technical toolkit</h2>
+      <details open><summary><span>Cloud security engineering<span class="lvl">Advanced</span></span></summary><div class="body">AWS (GuardDuty, Security Hub, WAF, Config, CloudWatch, IAM), Azure native controls, multi-account governance, cloud security architecture.</div></details>
+      <details><summary><span>Solution design and DevOps collaboration</span></summary><div class="body">Cloud security architecture, remediation design, working with platform and DevOps teams, and hands-on fixes with Terraform, Python and Go.</div></details>
+      <details><summary><span>Vulnerability management and application security</span></summary><div class="body">Orca Security for CSPM, CIEM and vulnerability management; IaC scanning and SAST/SCA checks in CI; WAF; vulnerability assessments and risk prioritisation.</div></details>
+      <details><summary><span>Runtime protection and CNAPP<span class="lvl">Advanced</span></span></summary><div class="body">Upwind eBPF runtime sensors, Orca agentless posture, container and Kubernetes workload protection and risk prioritisation.</div></details>
+      <details><summary><span>Detection and telemetry<span class="lvl">Expert</span></span></summary><div class="body">OpenTelemetry Collector and SDK, OpAMP, Data Prepper, OpenSearch and ELK, FortiSIEM, custom processors and GROK parsers, standard pipelines for logs, traces and metrics.</div></details>
+      <details><summary><span>Automation and infrastructure as code</span></summary><div class="body">Terraform, GitHub Actions, Python, Go and Linux.</div></details>
     </div>
   </section>
 
@@ -252,7 +325,7 @@ footer{padding:20px 0 32px;color:var(--muted);font-size:.9rem;background:var(--b
 <div class="contact" id="contact">
   <div class="wrap">
     <h2>Securing a cloud environment? Let’s talk.</h2>
-    <p>I’m open to conversations about cloud security engineering, CNAPP and runtime protection, and detection work.</p>
+    <p>I’m open to conversations about cloud security, application security and vulnerability management roles.</p>
     <div class="links">
       <a class="btn primary" href="mailto:admin@harpreetsingh.me">admin@harpreetsingh.me</a>
       <a class="btn" href="mailto:harpreet798677@gmail.com">harpreet798677@gmail.com</a>
